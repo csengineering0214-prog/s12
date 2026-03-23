@@ -1,0 +1,2 @@
+cd myapp\pom.xml
+mvn clean test
